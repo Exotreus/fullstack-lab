@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../P1Console/P1Console.csproj" />
+  <Project Path="Orders.csproj" />
+</Solution>
