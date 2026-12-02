@@ -1,5 +1,5 @@
 # Fullstack Lab
-Repository I use to become a fullstack developer and hopefully land a client or job in the summer of 2027.
+Repository I use as a practice ground to become a better fullstack developer and hopefully land a client or job in the summer of 2027.
 
 ## December Run
 A plan I have made to warm up before 2027 made up of 8 projects split up across two weeks, starting December 2nd. <br/>
