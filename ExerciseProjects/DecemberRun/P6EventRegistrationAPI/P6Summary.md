@@ -1,27 +1,40 @@
-# Day X — Project name
+# Day 6 - Event Registration API
 
 ## Objective
-What I was supposed to build.
+Simple API for a user to create (and get) events with a DTO in place to enforce validation of request bodies.
 
 ## What I understand
-Concepts I can explain without opening documentation.
+How to write a DTO, DataAnnotations
 
 ## What I can implement independently
-Things I can reproduce cleanly with no AI.
+DTOs
 
 ## Gray areas
-Concepts I recognize but cannot confidently explain or implement.
+Manual validation with ModelState thing
 
 ## Problems encountered
-What broke? What was the cause? How did I resolve it? Best list those things.
+1. **Problem**: `StartDate` defaulted to `0001-01-01T00:00:00`<br/>
+    **Cause**: Old default value in DTO still there<br/>
+    **Solution**: Remove default value of `StartDate`, make nullable and use `!.Value`
 
 ## External help
-Documentation, examples or AI assistance I needed. What I actually learned from them.
+AI was used for my inability to figure out how to throw a 400 when the post request wasn't properly formatted:
+```
+builder.Services.AddControllers().ConfigureApiBehaviorOptions(options => {
+    options.SuppressModelStateInvalidFilter = true;
+});
+```
+and
+```
+if (!ModelState.IsValid) {
+    return ValidationProblem(ModelState);
+}
+```
 
 ## Professional practices
-Engineering practices that I have either applied or overlooked.
+Ensured the `StartDate` of an `Event` is nullable in the DTO.
 
 ## Self-assessment
-- Conceptual understanding: /4
-- Independent implementation: /4
-- Debugging: /4
+- Conceptual understanding: 4/4
+- Independent implementation: 3/4
+- Debugging: 4/4
