@@ -1,4 +1,4 @@
-# Day X — Project name
+# Day 4 - Notes Database
 
 ## Objective
 A super simple console app that uses a `DbContext` for a database of `Note` objects.

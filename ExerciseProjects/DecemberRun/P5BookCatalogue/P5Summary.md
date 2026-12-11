@@ -1,27 +1,27 @@
-# Day X — Project name
+# Day 5 - Books and Authors Database
 
 ## Objective
-What I was supposed to build.
+Simple console app with a database of authors and their books, introducing relationships.
 
 ## What I understand
-Concepts I can explain without opening documentation.
+DBContext structure, Program, most of the app.
 
 ## What I can implement independently
-Things I can reproduce cleanly with no AI.
+Entirety of the application.
 
 ## Gray areas
-Concepts I recognize but cannot confidently explain or implement.
+Exactly how dbsets work in regards of relationships - how does adding Books to the list of an Author make them appear in the database?
 
 ## Problems encountered
-What broke? What was the cause? How did I resolve it? Best list those things.
+-
 
 ## External help
-Documentation, examples or AI assistance I needed. What I actually learned from them.
+AI used for clarification on how primary keys work in SQLite and how to write less explicit code in the program.
 
 ## Professional practices
-Engineering practices that I have either applied or overlooked.
+-
 
 ## Self-assessment
-- Conceptual understanding: /4
-- Independent implementation: /4
-- Debugging: /4
+- Conceptual understanding: 3/4
+- Independent implementation: 3/4
+- Debugging: 4/4
